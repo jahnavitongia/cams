@@ -1,0 +1,19 @@
+.DS_Store
+
+# Java
+backend/target/
+
+# Environment
+.env
+backend/.env
+frontend/.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Logs
+*.log
+
+# Private docs
+INTERVIEW_README.md
